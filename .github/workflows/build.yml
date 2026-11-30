@@ -4,8 +4,12 @@ name: Build APK
 
 on:
   push:
-    branches: [ "**" ]
+    branches: [ "main" ]
   workflow_dispatch:   # кнопка «Run workflow» для ручного запуска
+
+# Право записи нужно, чтобы выложить APK в ветку apk
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -39,3 +43,16 @@ jobs:
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 30
+
+      # Дополнительно кладём APK в ветку apk: его можно скачать прямо с телефона
+      # (Code → ветка apk → Chitaika-ABC.apk → Download), без распаковки zip.
+      - name: Опубликовать APK в ветку apk
+        if: github.ref == 'refs/heads/main'
+        run: |
+          mkdir out
+          cp app/build/outputs/apk/debug/app-debug.apk out/Chitaika-ABC.apk
+          cd out
+          git init -q -b apk
+          git add .
+          git -c user.name="github-actions" -c user.email="actions@github.com" commit -qm "APK для ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" apk
