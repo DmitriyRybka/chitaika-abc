@@ -1,0 +1,223 @@
+{
+  "id": "L03",
+  "module": 1,
+  "order": 3,
+  "title": "c, k, ck",
+  "phonics": [
+    "c",
+    "k",
+    "ck"
+  ],
+  "words": [
+    {
+      "text": "cat",
+      "parts": [
+        "c",
+        "a",
+        "t"
+      ],
+      "emoji": "🐱",
+      "ru": "кошка"
+    },
+    {
+      "text": "cap",
+      "parts": [
+        "c",
+        "a",
+        "p"
+      ],
+      "emoji": "🧢",
+      "ru": "кепка"
+    },
+    {
+      "text": "can",
+      "parts": [
+        "c",
+        "a",
+        "n"
+      ],
+      "emoji": "🥫",
+      "ru": "банка; мочь"
+    },
+    {
+      "text": "kit",
+      "parts": [
+        "k",
+        "i",
+        "t"
+      ],
+      "emoji": "🧰",
+      "ru": "набор"
+    },
+    {
+      "text": "kick",
+      "parts": [
+        "k",
+        "i",
+        "ck"
+      ],
+      "emoji": "⚽",
+      "ru": "пинать"
+    },
+    {
+      "text": "pick",
+      "parts": [
+        "p",
+        "i",
+        "ck"
+      ],
+      "emoji": "⛏️",
+      "ru": "выбирать"
+    },
+    {
+      "text": "tick",
+      "parts": [
+        "t",
+        "i",
+        "ck"
+      ],
+      "emoji": "✔️",
+      "ru": "галочка"
+    },
+    {
+      "text": "sick",
+      "parts": [
+        "s",
+        "i",
+        "ck"
+      ],
+      "emoji": "🤒",
+      "ru": "больной"
+    },
+    {
+      "text": "pack",
+      "parts": [
+        "p",
+        "a",
+        "ck"
+      ],
+      "emoji": "🎒",
+      "ru": "упаковать"
+    },
+    {
+      "text": "sack",
+      "parts": [
+        "s",
+        "a",
+        "ck"
+      ],
+      "emoji": "🛍️",
+      "ru": "мешок"
+    },
+    {
+      "text": "snack",
+      "parts": [
+        "s",
+        "n",
+        "a",
+        "ck"
+      ],
+      "emoji": "🍪",
+      "ru": "перекус"
+    },
+    {
+      "text": "stick",
+      "parts": [
+        "s",
+        "t",
+        "i",
+        "ck"
+      ],
+      "emoji": "🪵",
+      "ru": "палка"
+    },
+    {
+      "text": "picnic",
+      "parts": [
+        "p",
+        "i",
+        "c",
+        "n",
+        "i",
+        "c"
+      ],
+      "emoji": "🧺",
+      "ru": "пикник"
+    }
+  ],
+  "sightWords": [
+    {
+      "text": "to",
+      "emoji": "",
+      "ru": "к, в (направление)"
+    }
+  ],
+  "story": {
+    "id": "L03-story",
+    "title": "The Cat",
+    "emoji": "🐱",
+    "sentences": [
+      "A cat sat in a sack.",
+      "The cat is sick.",
+      "Pip packs a snack.",
+      "Pip kicks a can.",
+      "The cat naps."
+    ]
+  },
+  "tasks": [
+    {
+      "type": "listen_pick_picture",
+      "target": "cat",
+      "options": [
+        "can",
+        "stick",
+        "cat"
+      ]
+    },
+    {
+      "type": "listen_pick_picture",
+      "target": "picnic",
+      "options": [
+        "sack",
+        "can",
+        "picnic"
+      ]
+    },
+    {
+      "type": "read_pick_picture",
+      "target": "stick",
+      "options": [
+        "ant",
+        "stick",
+        "snack"
+      ]
+    },
+    {
+      "type": "read_pick_picture",
+      "target": "cap",
+      "options": [
+        "pan",
+        "cap",
+        "cat"
+      ]
+    },
+    {
+      "type": "listen_pick_word",
+      "target": "tick",
+      "options": [
+        "tick",
+        "pack",
+        "kick"
+      ]
+    },
+    {
+      "type": "pick_sound",
+      "target": "k",
+      "options": [
+        "k",
+        "i",
+        "p"
+      ]
+    }
+  ]
+}

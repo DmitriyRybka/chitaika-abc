@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Векторная иконка: открытая книжка с буквой «A». Без PNG — APK меньше. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- левая страница -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FF5B5BD6"
+        android:strokeWidth="2.5"
+        android:pathData="M54,40 C46,35 36,34 28,36 L28,72 C36,70 46,71 54,76 Z" />
+    <!-- правая страница -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FF5B5BD6"
+        android:strokeWidth="2.5"
+        android:pathData="M54,40 C62,35 72,34 80,36 L80,72 C72,70 62,71 54,76 Z" />
+    <!-- буква A на правой странице -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFE8505B"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M61,64 L67,45 L73,64 M63.5,57 L70.5,57" />
+    <!-- строчки на левой странице -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF5B5BD6"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M34,48 L48,49 M34,55 L48,56 M34,62 L44,62.5" />
+</vector>

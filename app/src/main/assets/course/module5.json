@@ -1,0 +1,2096 @@
+{
+ "modules": [
+  {
+   "number": 5,
+   "title": "Читаем бегло",
+   "emoji": "📚"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "L45",
+   "module": 5,
+   "order": 45,
+   "title": "-le",
+   "phonics": [
+    "le"
+   ],
+   "words": [
+    {
+     "text": "apple",
+     "parts": [
+      "a",
+      "p",
+      "p",
+      "le"
+     ],
+     "emoji": "🍎",
+     "ru": "яблоко"
+    },
+    {
+     "text": "table",
+     "parts": [
+      "t",
+      "a:a_e",
+      "b",
+      "le"
+     ],
+     "emoji": "🍽️",
+     "ru": "стол"
+    },
+    {
+     "text": "bottle",
+     "parts": [
+      "b",
+      "o",
+      "t",
+      "t",
+      "le"
+     ],
+     "emoji": "🍼",
+     "ru": "бутылка"
+    },
+    {
+     "text": "candle",
+     "parts": [
+      "c",
+      "a",
+      "n",
+      "d",
+      "le"
+     ],
+     "emoji": "🕯️",
+     "ru": "свеча"
+    },
+    {
+     "text": "little",
+     "parts": [
+      "l",
+      "i",
+      "t",
+      "t",
+      "le"
+     ],
+     "emoji": "🤏",
+     "ru": "маленький"
+    },
+    {
+     "text": "puzzle",
+     "parts": [
+      "p",
+      "u",
+      "zz",
+      "le"
+     ],
+     "emoji": "🧩",
+     "ru": "пазл"
+    },
+    {
+     "text": "bubble",
+     "parts": [
+      "b",
+      "u",
+      "b",
+      "b",
+      "le"
+     ],
+     "emoji": "🫧",
+     "ru": "пузырь"
+    },
+    {
+     "text": "turtle",
+     "parts": [
+      "t",
+      "ur",
+      "t",
+      "le"
+     ],
+     "emoji": "🐢",
+     "ru": "черепаха"
+    },
+    {
+     "text": "purple",
+     "parts": [
+      "p",
+      "ur",
+      "p",
+      "le"
+     ],
+     "emoji": "🟣",
+     "ru": "фиолетовый"
+    },
+    {
+     "text": "jungle",
+     "parts": [
+      "j",
+      "u",
+      "ng",
+      "le"
+     ],
+     "emoji": "🌴",
+     "ru": "джунгли"
+    },
+    {
+     "text": "castle",
+     "parts": [
+      "c",
+      "a",
+      "s",
+      "(t)",
+      "le"
+     ],
+     "emoji": "🏰",
+     "ru": "замок"
+    },
+    {
+     "text": "circle",
+     "parts": [
+      "c:c_s",
+      "ir",
+      "c",
+      "le"
+     ],
+     "emoji": "⭕",
+     "ru": "круг"
+    },
+    {
+     "text": "giggle",
+     "parts": [
+      "g",
+      "i",
+      "g",
+      "g",
+      "le"
+     ],
+     "emoji": "😆",
+     "ru": "хихикать"
+    }
+   ],
+   "sightWords": [
+    {
+     "text": "whole",
+     "emoji": "",
+     "ru": "целый"
+    }
+   ],
+   "story": {
+    "id": "L45-story",
+    "title": "The Purple Castle",
+    "emoji": "🏰",
+    "sentences": [
+     "A little turtle is in a purple castle.",
+     "On the table is an apple and a candle.",
+     "The turtle blows bubbles.",
+     "It giggles and plays with a puzzle."
+    ]
+   },
+   "tasks": [
+    {
+     "type": "listen_pick_picture",
+     "target": "puzzle",
+     "options": [
+      "jar",
+      "puzzle",
+      "tree"
+     ]
+    },
+    {
+     "type": "listen_pick_picture",
+     "target": "bottle",
+     "options": [
+      "candy",
+      "oil",
+      "bottle"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "little",
+     "options": [
+      "little",
+      "grape",
+      "comb"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "table",
+     "options": [
+      "table",
+      "spoon",
+      "Ralph"
+     ]
+    },
+    {
+     "type": "listen_pick_word",
+     "target": "apple",
+     "options": [
+      "candle",
+      "apple",
+      "little"
+     ]
+    },
+    {
+     "type": "pick_sound",
+     "target": "le",
+     "options": [
+      "le",
+      "ft",
+      "s_z"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L46",
+   "module": 5,
+   "order": 46,
+   "title": "-tion, -sion",
+   "phonics": [
+    "tion",
+    "sion"
+   ],
+   "words": [
+    {
+     "text": "station",
+     "parts": [
+      "st",
+      "a:a_e",
+      "tion"
+     ],
+     "emoji": "🚉",
+     "ru": "станция"
+    },
+    {
+     "text": "action",
+     "parts": [
+      "a",
+      "c",
+      "tion"
+     ],
+     "emoji": "🎬",
+     "ru": "действие"
+    },
+    {
+     "text": "nation",
+     "parts": [
+      "n",
+      "a:a_e",
+      "tion"
+     ],
+     "emoji": "🏳️",
+     "ru": "нация"
+    },
+    {
+     "text": "potion",
+     "parts": [
+      "p",
+      "o:o_e",
+      "tion"
+     ],
+     "emoji": "🧪",
+     "ru": "зелье"
+    },
+    {
+     "text": "lotion",
+     "parts": [
+      "l",
+      "o:o_e",
+      "tion"
+     ],
+     "emoji": "🧴",
+     "ru": "лосьон"
+    },
+    {
+     "text": "fraction",
+     "parts": [
+      "fr",
+      "a",
+      "c",
+      "tion"
+     ],
+     "emoji": "➗",
+     "ru": "дробь"
+    },
+    {
+     "text": "vision",
+     "parts": [
+      "v",
+      "i",
+      "sion"
+     ],
+     "emoji": "👁️",
+     "ru": "зрение"
+    },
+    {
+     "text": "television",
+     "parts": [
+      "t",
+      "e",
+      "l",
+      "e",
+      "v",
+      "i",
+      "sion"
+     ],
+     "emoji": "📺",
+     "ru": "телевизор"
+    },
+    {
+     "text": "division",
+     "parts": [
+      "d",
+      "i",
+      "v",
+      "i",
+      "sion"
+     ],
+     "emoji": "➗",
+     "ru": "деление"
+    },
+    {
+     "text": "explosion",
+     "parts": [
+      "e",
+      "x",
+      "pl",
+      "o:o_e",
+      "sion"
+     ],
+     "emoji": "💥",
+     "ru": "взрыв"
+    }
+   ],
+   "sightWords": [
+    {
+     "text": "question",
+     "emoji": "❓",
+     "ru": "вопрос"
+    }
+   ],
+   "story": {
+    "id": "L46-story",
+    "title": "The Potion",
+    "emoji": "🧪",
+    "sentences": [
+     "A wizard has a pink potion.",
+     "He mixes it at the station.",
+     "Bang! An explosion!",
+     "Now the wizard has a question: what went wrong?"
+    ]
+   },
+   "tasks": [
+    {
+     "type": "listen_pick_picture",
+     "target": "lotion",
+     "options": [
+      "lotion",
+      "turtle",
+      "ground"
+     ]
+    },
+    {
+     "type": "listen_pick_picture",
+     "target": "potion",
+     "options": [
+      "potion",
+      "oil",
+      "glasses"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "station",
+     "options": [
+      "sled",
+      "station",
+      "mouse"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "explosion",
+     "options": [
+      "smoke",
+      "explosion",
+      "bank"
+     ]
+    },
+    {
+     "type": "listen_pick_word",
+     "target": "television",
+     "options": [
+      "fraction",
+      "action",
+      "television"
+     ]
+    },
+    {
+     "type": "pick_sound",
+     "target": "tion",
+     "options": [
+      "mb",
+      "oy",
+      "tion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L47",
+   "module": 5,
+   "order": 47,
+   "title": "ea = «э»",
+   "phonics": [
+    "ea_e"
+   ],
+   "words": [
+    {
+     "text": "head",
+     "parts": [
+      "h",
+      "ea:ea_e",
+      "d"
+     ],
+     "emoji": "🧠",
+     "ru": "голова"
+    },
+    {
+     "text": "bread",
+     "parts": [
+      "br",
+      "ea:ea_e",
+      "d"
+     ],
+     "emoji": "🍞",
+     "ru": "хлеб"
+    },
+    {
+     "text": "heavy",
+     "parts": [
+      "h",
+      "ea:ea_e",
+      "v",
+      "y:y_ee"
+     ],
+     "emoji": "🏋️",
+     "ru": "тяжёлый"
+    },
+    {
+     "text": "feather",
+     "parts": [
+      "f",
+      "ea:ea_e",
+      "th:th_v",
+      "er"
+     ],
+     "emoji": "🪶",
+     "ru": "перо"
+    },
+    {
+     "text": "weather",
+     "parts": [
+      "w",
+      "ea:ea_e",
+      "th:th_v",
+      "er"
+     ],
+     "emoji": "🌦️",
+     "ru": "погода"
+    },
+    {
+     "text": "breakfast",
+     "parts": [
+      "br",
+      "ea:ea_e",
+      "k",
+      "f",
+      "a",
+      "st"
+     ],
+     "emoji": "🥞",
+     "ru": "завтрак"
+    },
+    {
+     "text": "sweater",
+     "parts": [
+      "sw",
+      "ea:ea_e",
+      "t",
+      "er"
+     ],
+     "emoji": "🧶",
+     "ru": "свитер"
+    },
+    {
+     "text": "ready",
+     "parts": [
+      "r",
+      "ea:ea_e",
+      "d",
+      "y:y_ee"
+     ],
+     "emoji": "✅",
+     "ru": "готов"
+    },
+    {
+     "text": "thread",
+     "parts": [
+      "th",
+      "r",
+      "ea:ea_e",
+      "d"
+     ],
+     "emoji": "🧵",
+     "ru": "нитка"
+    },
+    {
+     "text": "spread",
+     "parts": [
+      "sp",
+      "r",
+      "ea:ea_e",
+      "d"
+     ],
+     "emoji": "🧈",
+     "ru": "намазывать"
+    },
+    {
+     "text": "instead",
+     "parts": [
+      "i",
+      "n",
+      "st",
+      "ea:ea_e",
+      "d"
+     ],
+     "emoji": "🔄",
+     "ru": "вместо"
+    }
+   ],
+   "sightWords": [
+    {
+     "text": "great",
+     "emoji": "🌟",
+     "ru": "отличный"
+    }
+   ],
+   "story": {
+    "id": "L47-story",
+    "title": "Breakfast",
+    "emoji": "🥞",
+    "sentences": [
+     "The weather is cold.",
+     "I put on my red sweater.",
+     "Mum spreads jam on the bread.",
+     "Breakfast is ready. It is great!"
+    ]
+   },
+   "tasks": [
+    {
+     "type": "listen_pick_picture",
+     "target": "thread",
+     "options": [
+      "feet",
+      "thread",
+      "truck"
+     ]
+    },
+    {
+     "type": "listen_pick_picture",
+     "target": "breakfast",
+     "options": [
+      "breakfast",
+      "card",
+      "bird"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "bread",
+     "options": [
+      "sea",
+      "ring",
+      "bread"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "sweater",
+     "options": [
+      "pit",
+      "sweater",
+      "glass"
+     ]
+    },
+    {
+     "type": "listen_pick_word",
+     "target": "heavy",
+     "options": [
+      "ready",
+      "heavy",
+      "spread"
+     ]
+    },
+    {
+     "type": "pick_sound",
+     "target": "ea_e",
+     "options": [
+      "ea_e",
+      "sn",
+      "ew"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L48",
+   "module": 5,
+   "order": 48,
+   "title": "o = «а»",
+   "phonics": [
+    "o_u"
+   ],
+   "words": [
+    {
+     "text": "mother",
+     "parts": [
+      "m",
+      "o:o_u",
+      "th:th_v",
+      "er"
+     ],
+     "emoji": "👩",
+     "ru": "мама"
+    },
+    {
+     "text": "brother",
+     "parts": [
+      "br",
+      "o:o_u",
+      "th:th_v",
+      "er"
+     ],
+     "emoji": "👦",
+     "ru": "брат"
+    },
+    {
+     "text": "son",
+     "parts": [
+      "s",
+      "o:o_u",
+      "n"
+     ],
+     "emoji": "👦",
+     "ru": "сын"
+    },
+    {
+     "text": "love",
+     "parts": [
+      "l",
+      "o:o_u",
+      "v",
+      "(e)"
+     ],
+     "emoji": "❤️",
+     "ru": "любить"
+    },
+    {
+     "text": "glove",
+     "parts": [
+      "gl",
+      "o:o_u",
+      "v",
+      "(e)"
+     ],
+     "emoji": "🧤",
+     "ru": "перчатка"
+    },
+    {
+     "text": "dove",
+     "parts": [
+      "d",
+      "o:o_u",
+      "v",
+      "(e)"
+     ],
+     "emoji": "🕊️",
+     "ru": "голубь"
+    },
+    {
+     "text": "oven",
+     "parts": [
+      "o:o_u",
+      "v",
+      "e",
+      "n"
+     ],
+     "emoji": "♨️",
+     "ru": "духовка"
+    },
+    {
+     "text": "month",
+     "parts": [
+      "m",
+      "o:o_u",
+      "n",
+      "th"
+     ],
+     "emoji": "📅",
+     "ru": "месяц"
+    },
+    {
+     "text": "front",
+     "parts": [
+      "fr",
+      "o:o_u",
+      "nt"
+     ],
+     "emoji": "⬆️",
+     "ru": "перед"
+    },
+    {
+     "text": "won",
+     "parts": [
+      "w",
+      "o:o_u",
+      "n"
+     ],
+     "emoji": "🏆",
+     "ru": "выиграл"
+    },
+    {
+     "text": "other",
+     "parts": [
+      "o:o_u",
+      "th:th_v",
+      "er"
+     ],
+     "emoji": "🔀",
+     "ru": "другой"
+    },
+    {
+     "text": "nothing",
+     "parts": [
+      "n",
+      "o:o_u",
+      "th",
+      "ing"
+     ],
+     "emoji": "🫙",
+     "ru": "ничего"
+    }
+   ],
+   "sightWords": [
+    {
+     "text": "Monday",
+     "emoji": "📅",
+     "ru": "понедельник"
+    }
+   ],
+   "story": {
+    "id": "L48-story",
+    "title": "My Brother",
+    "emoji": "👦",
+    "sentences": [
+     "My mother has two sons.",
+     "My brother and I love to bake.",
+     "We put a cake in the oven.",
+     "My brother won a glove in a game.",
+     "Nothing is better than my brother!"
+    ]
+   },
+   "tasks": [
+    {
+     "type": "listen_pick_picture",
+     "target": "glove",
+     "options": [
+      "soap",
+      "glove",
+      "hill"
+     ]
+    },
+    {
+     "type": "listen_pick_picture",
+     "target": "dove",
+     "options": [
+      "dove",
+      "fox",
+      "club"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "mother",
+     "options": [
+      "shell",
+      "puzzle",
+      "mother"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "brother",
+     "options": [
+      "brother",
+      "bone",
+      "bow"
+     ]
+    },
+    {
+     "type": "listen_pick_word",
+     "target": "glove",
+     "options": [
+      "month",
+      "glove",
+      "front"
+     ]
+    },
+    {
+     "type": "pick_sound",
+     "target": "o_u",
+     "options": [
+      "o_u",
+      "ur",
+      "tion"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L49",
+   "module": 5,
+   "order": 49,
+   "title": "ey",
+   "phonics": [
+    "ey"
+   ],
+   "words": [
+    {
+     "text": "key",
+     "parts": [
+      "k",
+      "ey"
+     ],
+     "emoji": "🔑",
+     "ru": "ключ"
+    },
+    {
+     "text": "monkey",
+     "parts": [
+      "m",
+      "o:o_u",
+      "n",
+      "k",
+      "ey"
+     ],
+     "emoji": "🐒",
+     "ru": "обезьяна"
+    },
+    {
+     "text": "donkey",
+     "parts": [
+      "d",
+      "o",
+      "n",
+      "k",
+      "ey"
+     ],
+     "emoji": "🫏",
+     "ru": "осёл"
+    },
+    {
+     "text": "money",
+     "parts": [
+      "m",
+      "o:o_u",
+      "n",
+      "ey"
+     ],
+     "emoji": "💰",
+     "ru": "деньги"
+    },
+    {
+     "text": "honey",
+     "parts": [
+      "h",
+      "o:o_u",
+      "n",
+      "ey"
+     ],
+     "emoji": "🍯",
+     "ru": "мёд"
+    },
+    {
+     "text": "turkey",
+     "parts": [
+      "t",
+      "ur",
+      "k",
+      "ey"
+     ],
+     "emoji": "🦃",
+     "ru": "индейка"
+    },
+    {
+     "text": "valley",
+     "parts": [
+      "v",
+      "a",
+      "ll",
+      "ey"
+     ],
+     "emoji": "🏞️",
+     "ru": "долина"
+    },
+    {
+     "text": "chimney",
+     "parts": [
+      "ch",
+      "i",
+      "m",
+      "n",
+      "ey"
+     ],
+     "emoji": "🏭",
+     "ru": "дымовая труба"
+    },
+    {
+     "text": "hockey",
+     "parts": [
+      "h",
+      "o",
+      "ck",
+      "ey"
+     ],
+     "emoji": "🏒",
+     "ru": "хоккей"
+    }
+   ],
+   "sightWords": [
+    {
+     "text": "eye",
+     "emoji": "👁️",
+     "ru": "глаз"
+    }
+   ],
+   "story": {
+    "id": "L49-story",
+    "title": "The Monkey and the Key",
+    "emoji": "🐒",
+    "sentences": [
+     "A monkey is in the valley.",
+     "It has a key and some money.",
+     "The monkey gets honey from a donkey.",
+     "Then it plays hockey with a turkey!"
+    ]
+   },
+   "tasks": [
+    {
+     "type": "listen_pick_picture",
+     "target": "valley",
+     "options": [
+      "valley",
+      "bow",
+      "owl"
+     ]
+    },
+    {
+     "type": "listen_pick_picture",
+     "target": "hockey",
+     "options": [
+      "tail",
+      "hockey",
+      "pants"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "turkey",
+     "options": [
+      "turkey",
+      "moth",
+      "block"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "honey",
+     "options": [
+      "deer",
+      "cat",
+      "honey"
+     ]
+    },
+    {
+     "type": "listen_pick_word",
+     "target": "hockey",
+     "options": [
+      "money",
+      "valley",
+      "hockey"
+     ]
+    },
+    {
+     "type": "pick_sound",
+     "target": "ey",
+     "options": [
+      "tr",
+      "ey",
+      "ed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L50",
+   "module": 5,
+   "order": 50,
+   "title": "wa = «во»",
+   "phonics": [
+    "wa"
+   ],
+   "words": [
+    {
+     "text": "water",
+     "parts": [
+      "wa",
+      "t",
+      "er"
+     ],
+     "emoji": "💧",
+     "ru": "вода"
+    },
+    {
+     "text": "want",
+     "parts": [
+      "wa",
+      "nt"
+     ],
+     "emoji": "🙏",
+     "ru": "хотеть"
+    },
+    {
+     "text": "wash",
+     "parts": [
+      "wa",
+      "sh"
+     ],
+     "emoji": "🧼",
+     "ru": "мыть"
+    },
+    {
+     "text": "watch",
+     "parts": [
+      "wa",
+      "tch"
+     ],
+     "emoji": "⌚",
+     "ru": "часы; смотреть"
+    },
+    {
+     "text": "wasp",
+     "parts": [
+      "wa",
+      "s",
+      "p"
+     ],
+     "emoji": "🐝",
+     "ru": "оса"
+    },
+    {
+     "text": "swan",
+     "parts": [
+      "s",
+      "wa",
+      "n"
+     ],
+     "emoji": "🦢",
+     "ru": "лебедь"
+    },
+    {
+     "text": "swap",
+     "parts": [
+      "s",
+      "wa",
+      "p"
+     ],
+     "emoji": "🔄",
+     "ru": "обменять"
+    },
+    {
+     "text": "wallet",
+     "parts": [
+      "wa",
+      "ll",
+      "e",
+      "t"
+     ],
+     "emoji": "👛",
+     "ru": "кошелёк"
+    },
+    {
+     "text": "wand",
+     "parts": [
+      "wa",
+      "nd"
+     ],
+     "emoji": "🪄",
+     "ru": "волшебная палочка"
+    },
+    {
+     "text": "waffle",
+     "parts": [
+      "wa",
+      "ff",
+      "le"
+     ],
+     "emoji": "🧇",
+     "ru": "вафля"
+    }
+   ],
+   "sightWords": [
+    {
+     "text": "warm",
+     "emoji": "🌡️",
+     "ru": "тёплый"
+    }
+   ],
+   "story": {
+    "id": "L50-story",
+    "title": "The Swan",
+    "emoji": "🦢",
+    "sentences": [
+     "A white swan swims in the warm water.",
+     "A wasp lands on its wing.",
+     "The swan wants to wash it off.",
+     "We watch and eat a waffle."
+    ]
+   },
+   "tasks": [
+    {
+     "type": "listen_pick_picture",
+     "target": "waffle",
+     "options": [
+      "leg",
+      "mail",
+      "waffle"
+     ]
+    },
+    {
+     "type": "listen_pick_picture",
+     "target": "water",
+     "options": [
+      "mum",
+      "water",
+      "pet"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "watch",
+     "options": [
+      "feather",
+      "watch",
+      "soap"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "wand",
+     "options": [
+      "wand",
+      "pants",
+      "pen"
+     ]
+    },
+    {
+     "type": "listen_pick_word",
+     "target": "swap",
+     "options": [
+      "swap",
+      "wash",
+      "want"
+     ]
+    },
+    {
+     "type": "pick_sound",
+     "target": "wa",
+     "options": [
+      "wa",
+      "ur",
+      "ar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L51",
+   "module": 5,
+   "order": 51,
+   "title": "-ture",
+   "phonics": [
+    "ture"
+   ],
+   "words": [
+    {
+     "text": "picture",
+     "parts": [
+      "p",
+      "i",
+      "c",
+      "ture"
+     ],
+     "emoji": "🖼️",
+     "ru": "картина"
+    },
+    {
+     "text": "nature",
+     "parts": [
+      "n",
+      "a:a_e",
+      "ture"
+     ],
+     "emoji": "🌿",
+     "ru": "природа"
+    },
+    {
+     "text": "adventure",
+     "parts": [
+      "a",
+      "d",
+      "v",
+      "e",
+      "n",
+      "ture"
+     ],
+     "emoji": "🗺️",
+     "ru": "приключение"
+    },
+    {
+     "text": "mixture",
+     "parts": [
+      "m",
+      "i",
+      "x",
+      "ture"
+     ],
+     "emoji": "🥣",
+     "ru": "смесь"
+    },
+    {
+     "text": "future",
+     "parts": [
+      "f",
+      "u:u_e",
+      "ture"
+     ],
+     "emoji": "🔮",
+     "ru": "будущее"
+    },
+    {
+     "text": "creature",
+     "parts": [
+      "cr",
+      "ea",
+      "ture"
+     ],
+     "emoji": "👾",
+     "ru": "существо"
+    },
+    {
+     "text": "capture",
+     "parts": [
+      "c",
+      "a",
+      "p",
+      "ture"
+     ],
+     "emoji": "🎯",
+     "ru": "поймать"
+    },
+    {
+     "text": "furniture",
+     "parts": [
+      "f",
+      "ur",
+      "n",
+      "i",
+      "ture"
+     ],
+     "emoji": "🛋️",
+     "ru": "мебель"
+    },
+    {
+     "text": "sculpture",
+     "parts": [
+      "sc",
+      "u",
+      "l",
+      "p",
+      "ture"
+     ],
+     "emoji": "🗿",
+     "ru": "скульптура"
+    }
+   ],
+   "sightWords": [
+    {
+     "text": "beautiful",
+     "emoji": "🌸",
+     "ru": "красивый"
+    }
+   ],
+   "story": {
+    "id": "L51-story",
+    "title": "An Adventure",
+    "emoji": "🗺️",
+    "sentences": [
+     "Let us go on an adventure in nature!",
+     "I see a beautiful creature.",
+     "I take a picture of it.",
+     "It is a little green frog!"
+    ]
+   },
+   "tasks": [
+    {
+     "type": "listen_pick_picture",
+     "target": "creature",
+     "options": [
+      "claw",
+      "cloud",
+      "creature"
+     ]
+    },
+    {
+     "type": "listen_pick_picture",
+     "target": "sculpture",
+     "options": [
+      "apple",
+      "lamp",
+      "sculpture"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "furniture",
+     "options": [
+      "vest",
+      "furniture",
+      "sink"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "picture",
+     "options": [
+      "chimp",
+      "picture",
+      "stick"
+     ]
+    },
+    {
+     "type": "listen_pick_word",
+     "target": "creature",
+     "options": [
+      "creature",
+      "picture",
+      "adventure"
+     ]
+    },
+    {
+     "type": "pick_sound",
+     "target": "ture",
+     "options": [
+      "igh",
+      "p",
+      "ture"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L52",
+   "module": 5,
+   "order": 52,
+   "title": "ould, ought, aught",
+   "phonics": [
+    "ould",
+    "ought",
+    "aught"
+   ],
+   "words": [
+    {
+     "text": "could",
+     "parts": [
+      "c",
+      "ould"
+     ],
+     "emoji": "🤔",
+     "ru": "мог"
+    },
+    {
+     "text": "would",
+     "parts": [
+      "w",
+      "ould"
+     ],
+     "emoji": "🙋",
+     "ru": "бы (хотел бы)"
+    },
+    {
+     "text": "should",
+     "parts": [
+      "sh",
+      "ould"
+     ],
+     "emoji": "☝️",
+     "ru": "следует"
+    },
+    {
+     "text": "bought",
+     "parts": [
+      "b",
+      "ought"
+     ],
+     "emoji": "🛍️",
+     "ru": "купил"
+    },
+    {
+     "text": "brought",
+     "parts": [
+      "br",
+      "ought"
+     ],
+     "emoji": "🎁",
+     "ru": "принёс"
+    },
+    {
+     "text": "thought",
+     "parts": [
+      "th",
+      "ought"
+     ],
+     "emoji": "💭",
+     "ru": "думал"
+    },
+    {
+     "text": "fought",
+     "parts": [
+      "f",
+      "ought"
+     ],
+     "emoji": "🥊",
+     "ru": "сражался"
+    },
+    {
+     "text": "caught",
+     "parts": [
+      "c",
+      "aught"
+     ],
+     "emoji": "🎣",
+     "ru": "поймал"
+    },
+    {
+     "text": "taught",
+     "parts": [
+      "t",
+      "aught"
+     ],
+     "emoji": "👩‍🏫",
+     "ru": "учил"
+    },
+    {
+     "text": "daughter",
+     "parts": [
+      "d",
+      "aught",
+      "er"
+     ],
+     "emoji": "👧",
+     "ru": "дочь"
+    },
+    {
+     "text": "naughty",
+     "parts": [
+      "n",
+      "aught",
+      "y:y_ee"
+     ],
+     "emoji": "😈",
+     "ru": "непослушный"
+    }
+   ],
+   "sightWords": [
+    {
+     "text": "through",
+     "emoji": "",
+     "ru": "через, сквозь"
+    }
+   ],
+   "story": {
+    "id": "L52-story",
+    "title": "The Naughty Cat",
+    "emoji": "🐱",
+    "sentences": [
+     "Mum bought a fish.",
+     "The naughty cat caught it!",
+     "Mum thought: what should I do?",
+     "Her daughter brought a new fish.",
+     "Could the cat be good? It would try."
+    ]
+   },
+   "tasks": [
+    {
+     "type": "listen_pick_picture",
+     "target": "daughter",
+     "options": [
+      "daughter",
+      "gem",
+      "song"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "daughter",
+     "options": [
+      "circle",
+      "daughter",
+      "June"
+     ]
+    },
+    {
+     "type": "listen_pick_word",
+     "target": "daughter",
+     "options": [
+      "bought",
+      "daughter",
+      "thought"
+     ]
+    },
+    {
+     "type": "pick_sound",
+     "target": "ought",
+     "options": [
+      "ought",
+      "oy",
+      "p"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L53",
+   "module": 5,
+   "order": 53,
+   "title": "-ve, -ies",
+   "phonics": [
+    "ve",
+    "ies"
+   ],
+   "words": [
+    {
+     "text": "have",
+     "parts": [
+      "h",
+      "a",
+      "ve"
+     ],
+     "emoji": "🤲",
+     "ru": "иметь"
+    },
+    {
+     "text": "give",
+     "parts": [
+      "g",
+      "i",
+      "ve"
+     ],
+     "emoji": "🎁",
+     "ru": "давать"
+    },
+    {
+     "text": "live",
+     "parts": [
+      "l",
+      "i",
+      "ve"
+     ],
+     "emoji": "🏡",
+     "ru": "жить"
+    },
+    {
+     "text": "olive",
+     "parts": [
+      "o",
+      "l",
+      "i",
+      "ve"
+     ],
+     "emoji": "🫒",
+     "ru": "оливка"
+    },
+    {
+     "text": "sleeve",
+     "parts": [
+      "sl",
+      "ee",
+      "ve"
+     ],
+     "emoji": "👕",
+     "ru": "рукав"
+    },
+    {
+     "text": "above",
+     "parts": [
+      "a",
+      "b",
+      "o:o_u",
+      "ve"
+     ],
+     "emoji": "⬆️",
+     "ru": "над"
+    },
+    {
+     "text": "puppies",
+     "parts": [
+      "p",
+      "u",
+      "p",
+      "p",
+      "ies"
+     ],
+     "emoji": "🐶",
+     "ru": "щенки"
+    },
+    {
+     "text": "cities",
+     "parts": [
+      "c:c_s",
+      "i",
+      "t",
+      "ies"
+     ],
+     "emoji": "🏙️",
+     "ru": "города"
+    },
+    {
+     "text": "bunnies",
+     "parts": [
+      "b",
+      "u",
+      "n",
+      "n",
+      "ies"
+     ],
+     "emoji": "🐰",
+     "ru": "кролики"
+    },
+    {
+     "text": "stories",
+     "parts": [
+      "st",
+      "or",
+      "ies"
+     ],
+     "emoji": "📚",
+     "ru": "истории"
+    },
+    {
+     "text": "berries",
+     "parts": [
+      "b",
+      "e",
+      "r",
+      "r",
+      "ies"
+     ],
+     "emoji": "🫐",
+     "ru": "ягоды"
+    },
+    {
+     "text": "cherries",
+     "parts": [
+      "ch",
+      "e",
+      "r",
+      "r",
+      "ies"
+     ],
+     "emoji": "🍒",
+     "ru": "вишни"
+    },
+    {
+     "text": "families",
+     "parts": [
+      "f",
+      "a",
+      "m",
+      "i",
+      "l",
+      "ies"
+     ],
+     "emoji": "👨‍👩‍👧",
+     "ru": "семьи"
+    }
+   ],
+   "sightWords": [
+    {
+     "text": "ocean",
+     "emoji": "🌊",
+     "ru": "океан"
+    }
+   ],
+   "story": {
+    "id": "L53-story",
+    "title": "Puppies and Bunnies",
+    "emoji": "🐶",
+    "sentences": [
+     "Six puppies live above the shop.",
+     "They have two bunny friends.",
+     "The bunnies give them berries and cherries.",
+     "At night we read them stories."
+    ]
+   },
+   "tasks": [
+    {
+     "type": "listen_pick_picture",
+     "target": "olive",
+     "options": [
+      "olive",
+      "money",
+      "mat"
+     ]
+    },
+    {
+     "type": "listen_pick_picture",
+     "target": "bunnies",
+     "options": [
+      "bunnies",
+      "cloth",
+      "hat"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "cities",
+     "options": [
+      "fudge",
+      "boot",
+      "cities"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "sleeve",
+     "options": [
+      "olive",
+      "sleeve",
+      "bus"
+     ]
+    },
+    {
+     "type": "listen_pick_word",
+     "target": "families",
+     "options": [
+      "puppies",
+      "families",
+      "berries"
+     ]
+    },
+    {
+     "type": "pick_sound",
+     "target": "ve",
+     "options": [
+      "o",
+      "ve",
+      "qu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L54",
+   "module": 5,
+   "order": 54,
+   "title": "Финал: я умею читать!",
+   "phonics": [],
+   "words": [
+    {
+     "text": "cat",
+     "parts": [
+      "c",
+      "a",
+      "t"
+     ],
+     "emoji": "🐱",
+     "ru": "кошка"
+    },
+    {
+     "text": "fish",
+     "parts": [
+      "f",
+      "i",
+      "sh"
+     ],
+     "emoji": "🐟",
+     "ru": "рыба"
+    },
+    {
+     "text": "frog",
+     "parts": [
+      "fr",
+      "o",
+      "g"
+     ],
+     "emoji": "🐸",
+     "ru": "лягушка"
+    },
+    {
+     "text": "cake",
+     "parts": [
+      "c",
+      "a:a_e",
+      "k",
+      "(e)"
+     ],
+     "emoji": "🎂",
+     "ru": "торт"
+    },
+    {
+     "text": "bike",
+     "parts": [
+      "b",
+      "i:i_e",
+      "k",
+      "(e)"
+     ],
+     "emoji": "🚲",
+     "ru": "велосипед"
+    },
+    {
+     "text": "train",
+     "parts": [
+      "tr",
+      "ai",
+      "n"
+     ],
+     "emoji": "🚂",
+     "ru": "поезд"
+    },
+    {
+     "text": "tree",
+     "parts": [
+      "tr",
+      "ee"
+     ],
+     "emoji": "🌳",
+     "ru": "дерево"
+    },
+    {
+     "text": "boat",
+     "parts": [
+      "b",
+      "oa",
+      "t"
+     ],
+     "emoji": "⛵",
+     "ru": "лодка"
+    },
+    {
+     "text": "night",
+     "parts": [
+      "n",
+      "igh",
+      "t"
+     ],
+     "emoji": "🌙",
+     "ru": "ночь"
+    },
+    {
+     "text": "moon",
+     "parts": [
+      "m",
+      "oo",
+      "n"
+     ],
+     "emoji": "🌙",
+     "ru": "луна"
+    },
+    {
+     "text": "star",
+     "parts": [
+      "st",
+      "ar"
+     ],
+     "emoji": "⭐",
+     "ru": "звезда"
+    },
+    {
+     "text": "horse",
+     "parts": [
+      "h",
+      "or",
+      "s",
+      "(e)"
+     ],
+     "emoji": "🐴",
+     "ru": "лошадь"
+    },
+    {
+     "text": "bird",
+     "parts": [
+      "b",
+      "ir",
+      "d"
+     ],
+     "emoji": "🐦",
+     "ru": "птица"
+    },
+    {
+     "text": "house",
+     "parts": [
+      "h",
+      "ou",
+      "s",
+      "(e)"
+     ],
+     "emoji": "🏠",
+     "ru": "дом"
+    },
+    {
+     "text": "coin",
+     "parts": [
+      "c",
+      "oi",
+      "n"
+     ],
+     "emoji": "🪙",
+     "ru": "монета"
+    },
+    {
+     "text": "chair",
+     "parts": [
+      "ch",
+      "air"
+     ],
+     "emoji": "🪑",
+     "ru": "стул"
+    },
+    {
+     "text": "ball",
+     "parts": [
+      "b",
+      "all"
+     ],
+     "emoji": "⚽",
+     "ru": "мяч"
+    },
+    {
+     "text": "apple",
+     "parts": [
+      "a",
+      "p",
+      "p",
+      "le"
+     ],
+     "emoji": "🍎",
+     "ru": "яблоко"
+    },
+    {
+     "text": "picture",
+     "parts": [
+      "p",
+      "i",
+      "c",
+      "ture"
+     ],
+     "emoji": "🖼️",
+     "ru": "картина"
+    },
+    {
+     "text": "water",
+     "parts": [
+      "wa",
+      "t",
+      "er"
+     ],
+     "emoji": "💧",
+     "ru": "вода"
+    }
+   ],
+   "sightWords": [
+    {
+     "text": "goodbye",
+     "emoji": "👋",
+     "ru": "до свидания"
+    },
+    {
+     "text": "everybody",
+     "emoji": "👥",
+     "ru": "все"
+    }
+   ],
+   "story": {
+    "id": "L54-story",
+    "title": "I Can Read!",
+    "emoji": "🏆",
+    "sentences": [
+     "I can read a book!",
+     "I can read about a cat, a fish and a frog.",
+     "I can read about a star, the moon and the night.",
+     "Reading is fun.",
+     "Goodbye, everybody! See you in the next story!"
+    ]
+   },
+   "tasks": [
+    {
+     "type": "listen_pick_picture",
+     "target": "night",
+     "options": [
+      "night",
+      "toast",
+      "club"
+     ]
+    },
+    {
+     "type": "listen_pick_picture",
+     "target": "bird",
+     "options": [
+      "bird",
+      "little",
+      "seed"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "star",
+     "options": [
+      "cow",
+      "star",
+      "cart"
+     ]
+    },
+    {
+     "type": "read_pick_picture",
+     "target": "frog",
+     "options": [
+      "frog",
+      "ship",
+      "rock"
+     ]
+    },
+    {
+     "type": "listen_pick_word",
+     "target": "star",
+     "options": [
+      "star",
+      "frog",
+      "bike"
+     ]
+    }
+   ]
+  }
+ ]
+}

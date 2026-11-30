@@ -1,0 +1,356 @@
+{
+ "tales": [
+  {
+   "id": "red-hen",
+   "title": "The Little Red Hen",
+   "titleRu": "Маленькая рыжая курочка",
+   "emoji": "🐔",
+   "sentences": [
+    {
+     "text": "A little red hen lives on a farm.",
+     "ru": "На ферме живёт маленькая рыжая курочка."
+    },
+    {
+     "text": "She has a cat, a dog and a duck as friends.",
+     "ru": "У неё есть друзья: кот, пёс и утка."
+    },
+    {
+     "text": "One day the hen finds some seeds.",
+     "ru": "Однажды курочка находит зёрнышки."
+    },
+    {
+     "text": "\"Who will help me plant the seeds?\" she asks.",
+     "ru": "«Кто поможет мне посадить зёрна?» — спрашивает она."
+    },
+    {
+     "text": "\"Not I,\" says the cat.",
+     "ru": "«Не я», — говорит кот."
+    },
+    {
+     "text": "\"Not I,\" says the dog. \"Not I,\" says the duck.",
+     "ru": "«Не я», — говорит пёс. «Не я», — говорит утка."
+    },
+    {
+     "text": "So the little red hen plants the seeds.",
+     "ru": "И маленькая рыжая курочка сажает зёрна сама."
+    },
+    {
+     "text": "The seeds grow tall in the sun and rain.",
+     "ru": "Зёрна вырастают высокими под солнцем и дождём."
+    },
+    {
+     "text": "\"Who will help me make the bread?\"",
+     "ru": "«Кто поможет мне испечь хлеб?»"
+    },
+    {
+     "text": "\"Not I,\" say the cat, the dog and the duck.",
+     "ru": "«Не я», — говорят кот, пёс и утка."
+    },
+    {
+     "text": "So the hen makes the bread.",
+     "ru": "И курочка печёт хлеб сама."
+    },
+    {
+     "text": "\"Who will help me eat the bread?\"",
+     "ru": "«Кто поможет мне съесть хлеб?»"
+    },
+    {
+     "text": "\"I will!\" say the cat, the dog and the duck.",
+     "ru": "«Я!» — говорят кот, пёс и утка."
+    },
+    {
+     "text": "\"No,\" says the hen. \"I will eat it with my chicks.\"",
+     "ru": "«Нет, — говорит курочка. — Я съем его со своими цыплятами»."
+    }
+   ]
+  },
+  {
+   "id": "three-pigs",
+   "title": "The Three Little Pigs",
+   "titleRu": "Три поросёнка",
+   "emoji": "🐷",
+   "sentences": [
+    {
+     "text": "Three little pigs leave home.",
+     "ru": "Три поросёнка уходят из дома."
+    },
+    {
+     "text": "The first pig makes a house of straw.",
+     "ru": "Первый поросёнок строит дом из соломы."
+    },
+    {
+     "text": "The second pig makes a house of sticks.",
+     "ru": "Второй поросёнок строит дом из веток."
+    },
+    {
+     "text": "The third pig makes a house of bricks.",
+     "ru": "Третий поросёнок строит дом из кирпичей."
+    },
+    {
+     "text": "A big bad wolf comes to the straw house.",
+     "ru": "Большой злой волк приходит к соломенному дому."
+    },
+    {
+     "text": "\"Let me in!\" he shouts. \"No!\" says the pig.",
+     "ru": "«Впусти меня!» — кричит он. «Нет!» — отвечает поросёнок."
+    },
+    {
+     "text": "The wolf huffs and puffs and the house falls down.",
+     "ru": "Волк дует-дует, и дом падает."
+    },
+    {
+     "text": "The pig runs to the stick house.",
+     "ru": "Поросёнок бежит в домик из веток."
+    },
+    {
+     "text": "The wolf huffs and puffs. Crash! It falls down too.",
+     "ru": "Волк дует-дует. Бах! И этот дом падает."
+    },
+    {
+     "text": "The two pigs run to the brick house.",
+     "ru": "Два поросёнка бегут в кирпичный дом."
+    },
+    {
+     "text": "The wolf huffs and puffs, but the brick house stands.",
+     "ru": "Волк дует-дует, но кирпичный дом стоит."
+    },
+    {
+     "text": "The wolf climbs up the roof and down the chimney.",
+     "ru": "Волк лезет на крышу и вниз по трубе."
+    },
+    {
+     "text": "Splash! He lands in a pot of hot water!",
+     "ru": "Плюх! Он падает в котёл с горячей водой!"
+    },
+    {
+     "text": "The wolf runs off and the pigs are safe.",
+     "ru": "Волк убегает, а поросята в безопасности."
+    }
+   ]
+  },
+  {
+   "id": "gingerbread",
+   "title": "The Gingerbread Man",
+   "titleRu": "Пряничный человечек",
+   "emoji": "🍪",
+   "sentences": [
+    {
+     "text": "An old woman bakes a gingerbread man.",
+     "ru": "Старушка печёт пряничного человечка."
+    },
+    {
+     "text": "She opens the oven and he jumps out!",
+     "ru": "Она открывает духовку, а он выпрыгивает!"
+    },
+    {
+     "text": "\"Run, run, as fast as you can!",
+     "ru": "«Беги, беги изо всех сил!"
+    },
+    {
+     "text": "You can not catch me, I am the gingerbread man!\"",
+     "ru": "Не поймаешь меня, я пряничный человечек!»"
+    },
+    {
+     "text": "He runs past a cow. The cow can not catch him.",
+     "ru": "Он пробегает мимо коровы. Корова не может его поймать."
+    },
+    {
+     "text": "He runs past a horse. The horse can not catch him.",
+     "ru": "Он пробегает мимо лошади. Лошадь не может его поймать."
+    },
+    {
+     "text": "Then he comes to a river.",
+     "ru": "Потом он прибегает к реке."
+    },
+    {
+     "text": "A fox says: \"Jump on my back. I will help you.\"",
+     "ru": "Лиса говорит: «Прыгай мне на спину. Я помогу тебе»."
+    },
+    {
+     "text": "The gingerbread man jumps on the fox.",
+     "ru": "Пряничный человечек прыгает на лису."
+    },
+    {
+     "text": "\"Jump on my nose,\" says the fox.",
+     "ru": "«Прыгай мне на нос», — говорит лиса."
+    },
+    {
+     "text": "Snap! And that is the end of the gingerbread man.",
+     "ru": "Хрум! И это конец пряничного человечка."
+    }
+   ]
+  },
+  {
+   "id": "hare-tortoise",
+   "title": "The Hare and the Tortoise",
+   "titleRu": "Заяц и черепаха",
+   "emoji": "🐢",
+   "sentences": [
+    {
+     "text": "A hare is very fast. A tortoise is very slow.",
+     "ru": "Заяц очень быстрый. Черепаха очень медленная."
+    },
+    {
+     "text": "\"Let us run a race,\" says the tortoise.",
+     "ru": "«Давай побежим наперегонки», — говорит черепаха."
+    },
+    {
+     "text": "The hare laughs. \"I will win!\"",
+     "ru": "Заяц смеётся: «Я выиграю!»"
+    },
+    {
+     "text": "They start. The hare runs and runs.",
+     "ru": "Они стартуют. Заяц бежит и бежит."
+    },
+    {
+     "text": "The tortoise walks slowly, step by step.",
+     "ru": "Черепаха идёт медленно, шаг за шагом."
+    },
+    {
+     "text": "The hare stops under a tree.",
+     "ru": "Заяц останавливается под деревом."
+    },
+    {
+     "text": "\"I have lots of time,\" he thinks, and he sleeps.",
+     "ru": "«У меня много времени», — думает он и засыпает."
+    },
+    {
+     "text": "The tortoise does not stop.",
+     "ru": "Черепаха не останавливается."
+    },
+    {
+     "text": "She walks past the sleeping hare.",
+     "ru": "Она проходит мимо спящего зайца."
+    },
+    {
+     "text": "The hare wakes up and runs fast, but it is too late.",
+     "ru": "Заяц просыпается и бежит быстро, но уже поздно."
+    },
+    {
+     "text": "The tortoise wins the race!",
+     "ru": "Черепаха выигрывает гонку!"
+    },
+    {
+     "text": "Slow and steady wins the race.",
+     "ru": "Тише едешь — дальше будешь."
+    }
+   ]
+  },
+  {
+   "id": "goldilocks",
+   "title": "Goldilocks and the Three Bears",
+   "titleRu": "Златовласка и три медведя",
+   "emoji": "🐻",
+   "sentences": [
+    {
+     "text": "Three bears live in a house in the wood.",
+     "ru": "Три медведя живут в доме в лесу."
+    },
+    {
+     "text": "Dad Bear, Mum Bear and Baby Bear go for a walk.",
+     "ru": "Папа-медведь, мама-медведица и медвежонок идут гулять."
+    },
+    {
+     "text": "A girl with gold hair comes to the house.",
+     "ru": "К дому приходит девочка с золотыми волосами."
+    },
+    {
+     "text": "Her name is Goldilocks.",
+     "ru": "Её зовут Златовласка."
+    },
+    {
+     "text": "She sees three bowls of food on the table.",
+     "ru": "Она видит на столе три миски с едой."
+    },
+    {
+     "text": "The big bowl is too hot. The next bowl is too cold.",
+     "ru": "Большая миска слишком горячая. Следующая — слишком холодная."
+    },
+    {
+     "text": "The little bowl is just right, and she eats it all.",
+     "ru": "Маленькая — в самый раз, и она съедает всё."
+    },
+    {
+     "text": "She sits on the little chair, and it breaks!",
+     "ru": "Она садится на маленький стул, и он ломается!"
+    },
+    {
+     "text": "Then she goes up the stairs and sleeps in the little bed.",
+     "ru": "Потом она поднимается по лестнице и засыпает в маленькой кровати."
+    },
+    {
+     "text": "The bears come home.",
+     "ru": "Медведи возвращаются домой."
+    },
+    {
+     "text": "\"Who ate my food?\" cries Baby Bear.",
+     "ru": "«Кто съел мою еду?» — плачет медвежонок."
+    },
+    {
+     "text": "\"Who is in my bed?\" Goldilocks wakes up.",
+     "ru": "«Кто в моей кровати?» Златовласка просыпается."
+    },
+    {
+     "text": "She jumps out of the window and runs home.",
+     "ru": "Она выпрыгивает в окно и бежит домой."
+    }
+   ]
+  },
+  {
+   "id": "lion-mouse",
+   "title": "The Lion and the Mouse",
+   "titleRu": "Лев и мышь",
+   "emoji": "🦁",
+   "sentences": [
+    {
+     "text": "A big lion sleeps in the sun.",
+     "ru": "Большой лев спит на солнце."
+    },
+    {
+     "text": "A little mouse runs on his nose.",
+     "ru": "Маленькая мышка пробегает по его носу."
+    },
+    {
+     "text": "The lion wakes up and catches the mouse.",
+     "ru": "Лев просыпается и ловит мышку."
+    },
+    {
+     "text": "\"Let me go,\" says the mouse. \"One day I will help you.\"",
+     "ru": "«Отпусти меня, — говорит мышка. — Когда-нибудь я помогу тебе»."
+    },
+    {
+     "text": "The lion laughs, but he lets the mouse go.",
+     "ru": "Лев смеётся, но отпускает мышку."
+    },
+    {
+     "text": "One day the lion is caught in a net.",
+     "ru": "Однажды лев попадает в сеть."
+    },
+    {
+     "text": "He roars and roars, but he can not get out.",
+     "ru": "Он рычит и рычит, но не может выбраться."
+    },
+    {
+     "text": "The little mouse hears him.",
+     "ru": "Маленькая мышка слышит его."
+    },
+    {
+     "text": "She runs to the net and chews the rope.",
+     "ru": "Она бежит к сети и перегрызает верёвку."
+    },
+    {
+     "text": "Chew, chew, chew! The lion is free!",
+     "ru": "Хрум-хрум-хрум! Лев свободен!"
+    },
+    {
+     "text": "\"Thank you, little friend,\" says the lion.",
+     "ru": "«Спасибо, маленький друг», — говорит лев."
+    },
+    {
+     "text": "Small friends can be great friends.",
+     "ru": "Маленькие друзья могут быть большими друзьями."
+    }
+   ]
+  }
+ ]
+}

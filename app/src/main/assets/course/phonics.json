@@ -1,0 +1,1368 @@
+{
+ "phonics": [
+  {
+   "id": "s",
+   "grapheme": "s",
+   "say": "sss",
+   "hint": "Как русское С — змейка шипит",
+   "emoji": "🐍",
+   "examples": [
+    "sun",
+    "sit"
+   ]
+  },
+  {
+   "id": "a",
+   "grapheme": "a",
+   "say": "ah",
+   "hint": "Между А и Э, рот широко открыт",
+   "emoji": "🍎",
+   "examples": [
+    "at",
+    "cat"
+   ]
+  },
+  {
+   "id": "t",
+   "grapheme": "t",
+   "say": "tuh",
+   "hint": "Как Т, но кончик языка за зубами",
+   "emoji": "🐯",
+   "examples": [
+    "tap",
+    "top"
+   ]
+  },
+  {
+   "id": "p",
+   "grapheme": "p",
+   "say": "puh",
+   "hint": "Как П, с лёгким выдохом",
+   "emoji": "🐷",
+   "examples": [
+    "pan",
+    "pig"
+   ]
+  },
+  {
+   "id": "i",
+   "grapheme": "i",
+   "say": "ih",
+   "hint": "Короткое И, почти Ы",
+   "emoji": "🐛",
+   "examples": [
+    "in",
+    "pin"
+   ]
+  },
+  {
+   "id": "n",
+   "grapheme": "n",
+   "say": "nnn",
+   "hint": "Как Н",
+   "emoji": "👃",
+   "examples": [
+    "net",
+    "nap"
+   ]
+  },
+  {
+   "id": "c",
+   "grapheme": "c",
+   "say": "kuh",
+   "hint": "Буква c звучит как К",
+   "emoji": "🐱",
+   "examples": [
+    "cat",
+    "cap"
+   ]
+  },
+  {
+   "id": "k",
+   "grapheme": "k",
+   "say": "kuh",
+   "hint": "Как К",
+   "emoji": "🪁",
+   "examples": [
+    "kit",
+    "kick"
+   ]
+  },
+  {
+   "id": "ck",
+   "grapheme": "ck",
+   "say": "kuh",
+   "hint": "Две буквы — один звук К (в конце слова)",
+   "emoji": "🧦",
+   "examples": [
+    "sock",
+    "duck"
+   ]
+  },
+  {
+   "id": "e",
+   "grapheme": "e",
+   "say": "eh",
+   "hint": "Как Э",
+   "emoji": "🥚",
+   "examples": [
+    "egg",
+    "pen"
+   ]
+  },
+  {
+   "id": "h",
+   "grapheme": "h",
+   "say": "hah",
+   "hint": "Лёгкий выдох, как будто греешь руки",
+   "emoji": "🎩",
+   "examples": [
+    "hat",
+    "hen"
+   ]
+  },
+  {
+   "id": "r",
+   "grapheme": "r",
+   "say": "rrr",
+   "hint": "Р без дрожания языка",
+   "emoji": "🐀",
+   "examples": [
+    "rat",
+    "red"
+   ]
+  },
+  {
+   "id": "m",
+   "grapheme": "m",
+   "say": "mmm",
+   "hint": "Как М — «ммм, вкусно!»",
+   "emoji": "🌙",
+   "examples": [
+    "map",
+    "man"
+   ]
+  },
+  {
+   "id": "d",
+   "grapheme": "d",
+   "say": "duh",
+   "hint": "Как Д",
+   "emoji": "🐶",
+   "examples": [
+    "dog",
+    "dad"
+   ]
+  },
+  {
+   "id": "g",
+   "grapheme": "g",
+   "say": "guh",
+   "hint": "Как Г",
+   "emoji": "🐐",
+   "examples": [
+    "got",
+    "dig"
+   ]
+  },
+  {
+   "id": "o",
+   "grapheme": "o",
+   "say": "aw",
+   "hint": "Короткое О, губы кругло",
+   "emoji": "🐙",
+   "examples": [
+    "on",
+    "dog"
+   ]
+  },
+  {
+   "id": "u",
+   "grapheme": "u",
+   "say": "uh",
+   "hint": "Похоже на короткое А в слове «сад»",
+   "emoji": "☂️",
+   "examples": [
+    "up",
+    "sun"
+   ]
+  },
+  {
+   "id": "l",
+   "grapheme": "l",
+   "say": "lll",
+   "hint": "Как Л",
+   "emoji": "🦁",
+   "examples": [
+    "leg",
+    "lip"
+   ]
+  },
+  {
+   "id": "f",
+   "grapheme": "f",
+   "say": "fff",
+   "hint": "Как Ф",
+   "emoji": "🐟",
+   "examples": [
+    "fan",
+    "fun"
+   ]
+  },
+  {
+   "id": "b",
+   "grapheme": "b",
+   "say": "buh",
+   "hint": "Как Б",
+   "emoji": "🚌",
+   "examples": [
+    "bat",
+    "bed"
+   ]
+  },
+  {
+   "id": "j",
+   "grapheme": "j",
+   "say": "juh",
+   "hint": "Как ДЖ — одним звуком",
+   "emoji": "🫙",
+   "examples": [
+    "jam",
+    "jet"
+   ]
+  },
+  {
+   "id": "z",
+   "grapheme": "z",
+   "say": "zzz",
+   "hint": "Как З — пчела жужжит",
+   "emoji": "🦓",
+   "examples": [
+    "zip",
+    "zap"
+   ]
+  },
+  {
+   "id": "w",
+   "grapheme": "w",
+   "say": "wuh",
+   "hint": "Губы трубочкой: быстро «уа»",
+   "emoji": "🕸️",
+   "examples": [
+    "web",
+    "win"
+   ]
+  },
+  {
+   "id": "v",
+   "grapheme": "v",
+   "say": "vvv",
+   "hint": "Как В",
+   "emoji": "🚐",
+   "examples": [
+    "van",
+    "vet"
+   ]
+  },
+  {
+   "id": "y",
+   "grapheme": "y",
+   "say": "yuh",
+   "hint": "В начале слова — как Й",
+   "emoji": "🪀",
+   "examples": [
+    "yes",
+    "yak"
+   ]
+  },
+  {
+   "id": "x",
+   "grapheme": "x",
+   "say": "ks",
+   "hint": "Одна буква — два звука: КС",
+   "emoji": "🦊",
+   "examples": [
+    "box",
+    "fox"
+   ]
+  },
+  {
+   "id": "qu",
+   "grapheme": "qu",
+   "say": "kwuh",
+   "hint": "Всегда вместе: КВ",
+   "emoji": "👑",
+   "examples": [
+    "quiz",
+    "quick"
+   ]
+  },
+  {
+   "id": "ff",
+   "grapheme": "ff",
+   "say": "fff",
+   "hint": "Две одинаковые буквы — один звук Ф",
+   "emoji": "💨",
+   "examples": [
+    "off",
+    "puff"
+   ]
+  },
+  {
+   "id": "ll",
+   "grapheme": "ll",
+   "say": "lll",
+   "hint": "Две буквы — один звук Л",
+   "emoji": "🔔",
+   "examples": [
+    "bell",
+    "hill"
+   ]
+  },
+  {
+   "id": "ss",
+   "grapheme": "ss",
+   "say": "sss",
+   "hint": "Две буквы — один звук С",
+   "emoji": "😘",
+   "examples": [
+    "kiss",
+    "dress"
+   ]
+  },
+  {
+   "id": "zz",
+   "grapheme": "zz",
+   "say": "zzz",
+   "hint": "Две буквы — один звук З",
+   "emoji": "🐝",
+   "examples": [
+    "buzz",
+    "fizz"
+   ]
+  },
+  {
+   "id": "sh",
+   "grapheme": "sh",
+   "say": "shhh",
+   "hint": "Как Ш, мягко — «тише!»",
+   "emoji": "🚢",
+   "examples": [
+    "ship",
+    "fish"
+   ]
+  },
+  {
+   "id": "ch",
+   "grapheme": "ch",
+   "say": "chuh",
+   "hint": "Как Ч",
+   "emoji": "🐤",
+   "examples": [
+    "chip",
+    "chin"
+   ]
+  },
+  {
+   "id": "tch",
+   "grapheme": "tch",
+   "say": "chuh",
+   "hint": "Три буквы — звук Ч (после короткой гласной)",
+   "emoji": "🧤",
+   "examples": [
+    "catch",
+    "match"
+   ]
+  },
+  {
+   "id": "th",
+   "grapheme": "th",
+   "say": "thuh",
+   "hint": "Кончик языка между зубами, дуем без голоса",
+   "emoji": "🛁",
+   "examples": [
+    "thin",
+    "bath"
+   ]
+  },
+  {
+   "id": "th_v",
+   "grapheme": "th",
+   "say": "the",
+   "hint": "Язык между зубами, с голосом (как в this)",
+   "emoji": "👉",
+   "examples": [
+    "this",
+    "that"
+   ]
+  },
+  {
+   "id": "ng",
+   "grapheme": "ng",
+   "say": "ung",
+   "hint": "Звук Н «в нос» — язык сзади",
+   "emoji": "👑",
+   "examples": [
+    "king",
+    "ring"
+   ]
+  },
+  {
+   "id": "nk",
+   "grapheme": "nk",
+   "say": "unk",
+   "hint": "НК, первая часть «в нос»",
+   "emoji": "🩷",
+   "examples": [
+    "pink",
+    "sink"
+   ]
+  },
+  {
+   "id": "wh",
+   "grapheme": "wh",
+   "say": "wuh",
+   "hint": "Как w — губы трубочкой",
+   "emoji": "❓",
+   "examples": [
+    "when",
+    "which"
+   ]
+  },
+  {
+   "id": "ph",
+   "grapheme": "ph",
+   "say": "fff",
+   "hint": "Две буквы — звук Ф",
+   "emoji": "🐬",
+   "examples": [
+    "dolphin",
+    "graph"
+   ]
+  },
+  {
+   "id": "bl",
+   "grapheme": "bl",
+   "say": "bluh",
+   "hint": "Сливаем Б и Л",
+   "emoji": "⚫",
+   "examples": [
+    "black",
+    "block"
+   ]
+  },
+  {
+   "id": "cl",
+   "grapheme": "cl",
+   "say": "kluh",
+   "hint": "Сливаем К и Л",
+   "emoji": "👏",
+   "examples": [
+    "clap",
+    "clock"
+   ]
+  },
+  {
+   "id": "fl",
+   "grapheme": "fl",
+   "say": "fluh",
+   "hint": "Сливаем Ф и Л",
+   "emoji": "🚩",
+   "examples": [
+    "flag",
+    "flip"
+   ]
+  },
+  {
+   "id": "gl",
+   "grapheme": "gl",
+   "say": "gluh",
+   "hint": "Сливаем Г и Л",
+   "emoji": "🥛",
+   "examples": [
+    "glad",
+    "glass"
+   ]
+  },
+  {
+   "id": "pl",
+   "grapheme": "pl",
+   "say": "pluh",
+   "hint": "Сливаем П и Л",
+   "emoji": "🔌",
+   "examples": [
+    "plug",
+    "plan"
+   ]
+  },
+  {
+   "id": "sl",
+   "grapheme": "sl",
+   "say": "sluh",
+   "hint": "Сливаем С и Л",
+   "emoji": "🛷",
+   "examples": [
+    "sled",
+    "slip"
+   ]
+  },
+  {
+   "id": "br",
+   "grapheme": "br",
+   "say": "bruh",
+   "hint": "Сливаем Б и Р",
+   "emoji": "🧱",
+   "examples": [
+    "brick",
+    "brush"
+   ]
+  },
+  {
+   "id": "cr",
+   "grapheme": "cr",
+   "say": "kruh",
+   "hint": "Сливаем К и Р",
+   "emoji": "🦀",
+   "examples": [
+    "crab",
+    "crib"
+   ]
+  },
+  {
+   "id": "dr",
+   "grapheme": "dr",
+   "say": "druh",
+   "hint": "Сливаем Д и Р",
+   "emoji": "🥁",
+   "examples": [
+    "drum",
+    "drip"
+   ]
+  },
+  {
+   "id": "fr",
+   "grapheme": "fr",
+   "say": "fruh",
+   "hint": "Сливаем Ф и Р",
+   "emoji": "🐸",
+   "examples": [
+    "frog",
+    "fresh"
+   ]
+  },
+  {
+   "id": "gr",
+   "grapheme": "gr",
+   "say": "gruh",
+   "hint": "Сливаем Г и Р",
+   "emoji": "🌱",
+   "examples": [
+    "grass",
+    "grin"
+   ]
+  },
+  {
+   "id": "pr",
+   "grapheme": "pr",
+   "say": "pruh",
+   "hint": "Сливаем П и Р",
+   "emoji": "🖨️",
+   "examples": [
+    "print",
+    "press"
+   ]
+  },
+  {
+   "id": "tr",
+   "grapheme": "tr",
+   "say": "truh",
+   "hint": "Сливаем Т и Р",
+   "emoji": "🚚",
+   "examples": [
+    "truck",
+    "trip"
+   ]
+  },
+  {
+   "id": "sc",
+   "grapheme": "sc",
+   "say": "skuh",
+   "hint": "Сливаем С и К",
+   "emoji": "🩹",
+   "examples": [
+    "scab",
+    "scan"
+   ]
+  },
+  {
+   "id": "sk",
+   "grapheme": "sk",
+   "say": "skuh",
+   "hint": "Сливаем С и К",
+   "emoji": "⏭️",
+   "examples": [
+    "skip",
+    "skin"
+   ]
+  },
+  {
+   "id": "sm",
+   "grapheme": "sm",
+   "say": "smuh",
+   "hint": "Сливаем С и М",
+   "emoji": "👃",
+   "examples": [
+    "smell",
+    "small"
+   ]
+  },
+  {
+   "id": "sn",
+   "grapheme": "sn",
+   "say": "snuh",
+   "hint": "Сливаем С и Н",
+   "emoji": "📸",
+   "examples": [
+    "snap",
+    "snack"
+   ]
+  },
+  {
+   "id": "sp",
+   "grapheme": "sp",
+   "say": "spuh",
+   "hint": "Сливаем С и П",
+   "emoji": "🔴",
+   "examples": [
+    "spot",
+    "spin"
+   ]
+  },
+  {
+   "id": "st",
+   "grapheme": "st",
+   "say": "stuh",
+   "hint": "Сливаем С и Т",
+   "emoji": "🛑",
+   "examples": [
+    "stop",
+    "step"
+   ]
+  },
+  {
+   "id": "sw",
+   "grapheme": "sw",
+   "say": "swuh",
+   "hint": "Сливаем С и W",
+   "emoji": "🏊",
+   "examples": [
+    "swim",
+    "swing"
+   ]
+  },
+  {
+   "id": "nd",
+   "grapheme": "nd",
+   "say": "und",
+   "hint": "НД в конце слова",
+   "emoji": "✋",
+   "examples": [
+    "hand",
+    "end"
+   ]
+  },
+  {
+   "id": "nt",
+   "grapheme": "nt",
+   "say": "unt",
+   "hint": "НТ в конце слова",
+   "emoji": "⛺",
+   "examples": [
+    "tent",
+    "plant"
+   ]
+  },
+  {
+   "id": "mp",
+   "grapheme": "mp",
+   "say": "ump",
+   "hint": "МП в конце слова",
+   "emoji": "💡",
+   "examples": [
+    "lamp",
+    "jump"
+   ]
+  },
+  {
+   "id": "lt",
+   "grapheme": "lt",
+   "say": "ult",
+   "hint": "ЛТ в конце слова",
+   "emoji": "🥋",
+   "examples": [
+    "belt",
+    "melt"
+   ]
+  },
+  {
+   "id": "ft",
+   "grapheme": "ft",
+   "say": "uft",
+   "hint": "ФТ в конце слова",
+   "emoji": "🎁",
+   "examples": [
+    "gift",
+    "left"
+   ]
+  },
+  {
+   "id": "s_z",
+   "grapheme": "s",
+   "say": "zzz",
+   "hint": "s на конце часто звучит как З: dogs",
+   "emoji": "🐕",
+   "examples": [
+    "dogs",
+    "beds"
+   ]
+  },
+  {
+   "id": "es",
+   "grapheme": "es",
+   "say": "iz",
+   "hint": "es на конце — «из»: boxes",
+   "emoji": "📦",
+   "examples": [
+    "boxes",
+    "dishes"
+   ]
+  },
+  {
+   "id": "ed",
+   "grapheme": "ed",
+   "say": "d",
+   "hint": "ed — прошедшее время: «т», «д» или «ид»",
+   "emoji": "⏮️",
+   "examples": [
+    "jumped",
+    "landed"
+   ]
+  },
+  {
+   "id": "ing",
+   "grapheme": "ing",
+   "say": "ing",
+   "hint": "ing — «инг», действие сейчас",
+   "emoji": "🏃",
+   "examples": [
+    "sing",
+    "jumping"
+   ]
+  },
+  {
+   "id": "a_e",
+   "grapheme": "a_e",
+   "say": "ay",
+   "hint": "Волшебная e в конце: a читается ЭЙ",
+   "emoji": "🎂",
+   "examples": [
+    "cake",
+    "name"
+   ]
+  },
+  {
+   "id": "i_e",
+   "grapheme": "i_e",
+   "say": "eye",
+   "hint": "Волшебная e: i читается АЙ",
+   "emoji": "🚲",
+   "examples": [
+    "bike",
+    "kite"
+   ]
+  },
+  {
+   "id": "o_e",
+   "grapheme": "o_e",
+   "say": "oh",
+   "hint": "Волшебная e: o читается ОУ",
+   "emoji": "🏠",
+   "examples": [
+    "home",
+    "bone"
+   ]
+  },
+  {
+   "id": "u_e",
+   "grapheme": "u_e",
+   "say": "you",
+   "hint": "Волшебная e: u читается ЮУ",
+   "emoji": "🧊",
+   "examples": [
+    "cube",
+    "tube"
+   ]
+  },
+  {
+   "id": "e_e",
+   "grapheme": "e_e",
+   "say": "ee",
+   "hint": "Волшебная e: e читается ИИ",
+   "emoji": "🧑",
+   "examples": [
+    "these",
+    "Pete"
+   ]
+  },
+  {
+   "id": "ai",
+   "grapheme": "ai",
+   "say": "ay",
+   "hint": "ai — ЭЙ (в середине слова)",
+   "emoji": "🌧️",
+   "examples": [
+    "rain",
+    "train"
+   ]
+  },
+  {
+   "id": "ay",
+   "grapheme": "ay",
+   "say": "ay",
+   "hint": "ay — ЭЙ (в конце слова)",
+   "emoji": "🎲",
+   "examples": [
+    "play",
+    "day"
+   ]
+  },
+  {
+   "id": "ee",
+   "grapheme": "ee",
+   "say": "ee",
+   "hint": "Долгое ИИ",
+   "emoji": "🐝",
+   "examples": [
+    "bee",
+    "tree"
+   ]
+  },
+  {
+   "id": "ea",
+   "grapheme": "ea",
+   "say": "ee",
+   "hint": "ea чаще всего — долгое ИИ",
+   "emoji": "🌊",
+   "examples": [
+    "sea",
+    "tea"
+   ]
+  },
+  {
+   "id": "oa",
+   "grapheme": "oa",
+   "say": "oh",
+   "hint": "oa — ОУ",
+   "emoji": "⛵",
+   "examples": [
+    "boat",
+    "goat"
+   ]
+  },
+  {
+   "id": "ow",
+   "grapheme": "ow",
+   "say": "oh",
+   "hint": "ow — ОУ (как в snow)",
+   "emoji": "❄️",
+   "examples": [
+    "snow",
+    "slow"
+   ]
+  },
+  {
+   "id": "ie",
+   "grapheme": "ie",
+   "say": "eye",
+   "hint": "ie — АЙ",
+   "emoji": "🥧",
+   "examples": [
+    "pie",
+    "tie"
+   ]
+  },
+  {
+   "id": "igh",
+   "grapheme": "igh",
+   "say": "eye",
+   "hint": "Три буквы — АЙ (gh молчат)",
+   "emoji": "🌙",
+   "examples": [
+    "night",
+    "light"
+   ]
+  },
+  {
+   "id": "y_i",
+   "grapheme": "y",
+   "say": "eye",
+   "hint": "y в конце короткого слова — АЙ",
+   "emoji": "🪰",
+   "examples": [
+    "fly",
+    "sky"
+   ]
+  },
+  {
+   "id": "y_ee",
+   "grapheme": "y",
+   "say": "ee",
+   "hint": "y в конце длинного слова — И",
+   "emoji": "😀",
+   "examples": [
+    "happy",
+    "funny"
+   ]
+  },
+  {
+   "id": "ue",
+   "grapheme": "ue",
+   "say": "oo",
+   "hint": "ue — долгое УУ",
+   "emoji": "🔵",
+   "examples": [
+    "blue",
+    "glue"
+   ]
+  },
+  {
+   "id": "ew",
+   "grapheme": "ew",
+   "say": "oo",
+   "hint": "ew — долгое УУ (или ЮУ)",
+   "emoji": "🆕",
+   "examples": [
+    "new",
+    "chew"
+   ]
+  },
+  {
+   "id": "oo",
+   "grapheme": "oo",
+   "say": "oo",
+   "hint": "Долгое УУ",
+   "emoji": "🌙",
+   "examples": [
+    "moon",
+    "spoon"
+   ]
+  },
+  {
+   "id": "oo_u",
+   "grapheme": "oo",
+   "say": "ook",
+   "hint": "Короткое У",
+   "emoji": "📚",
+   "examples": [
+    "book",
+    "look"
+   ]
+  },
+  {
+   "id": "ar",
+   "grapheme": "ar",
+   "say": "ar",
+   "hint": "ar — долгое А",
+   "emoji": "🚗",
+   "examples": [
+    "car",
+    "star"
+   ]
+  },
+  {
+   "id": "or",
+   "grapheme": "or",
+   "say": "or",
+   "hint": "or — долгое О",
+   "emoji": "🍴",
+   "examples": [
+    "fork",
+    "corn"
+   ]
+  },
+  {
+   "id": "ore",
+   "grapheme": "ore",
+   "say": "or",
+   "hint": "ore — долгое О (e молчит)",
+   "emoji": "🏬",
+   "examples": [
+    "more",
+    "store"
+   ]
+  },
+  {
+   "id": "er",
+   "grapheme": "er",
+   "say": "er",
+   "hint": "er — звук Ё без Й",
+   "emoji": "👧",
+   "examples": [
+    "her",
+    "sister"
+   ]
+  },
+  {
+   "id": "ir",
+   "grapheme": "ir",
+   "say": "er",
+   "hint": "ir — тот же звук, что er",
+   "emoji": "🐦",
+   "examples": [
+    "bird",
+    "girl"
+   ]
+  },
+  {
+   "id": "ur",
+   "grapheme": "ur",
+   "say": "er",
+   "hint": "ur — тот же звук, что er",
+   "emoji": "🔥",
+   "examples": [
+    "burn",
+    "turn"
+   ]
+  },
+  {
+   "id": "ou",
+   "grapheme": "ou",
+   "say": "ow",
+   "hint": "ou — АУ",
+   "emoji": "☁️",
+   "examples": [
+    "out",
+    "cloud"
+   ]
+  },
+  {
+   "id": "ow_ou",
+   "grapheme": "ow",
+   "say": "ow",
+   "hint": "ow — АУ (как в cow)",
+   "emoji": "🐄",
+   "examples": [
+    "cow",
+    "owl"
+   ]
+  },
+  {
+   "id": "oi",
+   "grapheme": "oi",
+   "say": "oy",
+   "hint": "oi — ОЙ (в середине слова)",
+   "emoji": "🪙",
+   "examples": [
+    "coin",
+    "oil"
+   ]
+  },
+  {
+   "id": "oy",
+   "grapheme": "oy",
+   "say": "oy",
+   "hint": "oy — ОЙ (в конце слова)",
+   "emoji": "🧸",
+   "examples": [
+    "boy",
+    "toy"
+   ]
+  },
+  {
+   "id": "air",
+   "grapheme": "air",
+   "say": "air",
+   "hint": "air — ЭА",
+   "emoji": "🪑",
+   "examples": [
+    "hair",
+    "chair"
+   ]
+  },
+  {
+   "id": "are",
+   "grapheme": "are",
+   "say": "air",
+   "hint": "are — ЭА (в словах care, share)",
+   "emoji": "🐇",
+   "examples": [
+    "care",
+    "hare"
+   ]
+  },
+  {
+   "id": "ear",
+   "grapheme": "ear",
+   "say": "ear",
+   "hint": "ear — ИА",
+   "emoji": "👂",
+   "examples": [
+    "ear",
+    "hear"
+   ]
+  },
+  {
+   "id": "eer",
+   "grapheme": "eer",
+   "say": "ear",
+   "hint": "eer — ИА",
+   "emoji": "🦌",
+   "examples": [
+    "deer",
+    "cheer"
+   ]
+  },
+  {
+   "id": "aw",
+   "grapheme": "aw",
+   "say": "aw",
+   "hint": "aw — долгое О",
+   "emoji": "🐾",
+   "examples": [
+    "saw",
+    "paw"
+   ]
+  },
+  {
+   "id": "au",
+   "grapheme": "au",
+   "say": "aw",
+   "hint": "au — долгое О",
+   "emoji": "🚀",
+   "examples": [
+    "launch",
+    "August"
+   ]
+  },
+  {
+   "id": "all",
+   "grapheme": "all",
+   "say": "all",
+   "hint": "all — ОЛ",
+   "emoji": "⚽",
+   "examples": [
+    "ball",
+    "tall"
+   ]
+  },
+  {
+   "id": "c_s",
+   "grapheme": "c",
+   "say": "sss",
+   "hint": "c перед e, i, y звучит как С",
+   "emoji": "🧊",
+   "examples": [
+    "ice",
+    "city"
+   ]
+  },
+  {
+   "id": "g_j",
+   "grapheme": "g",
+   "say": "juh",
+   "hint": "g перед e, i, y часто звучит как ДЖ",
+   "emoji": "💎",
+   "examples": [
+    "gem",
+    "page"
+   ]
+  },
+  {
+   "id": "dge",
+   "grapheme": "dge",
+   "say": "juh",
+   "hint": "dge — ДЖ (после короткой гласной)",
+   "emoji": "🌉",
+   "examples": [
+    "bridge",
+    "badge"
+   ]
+  },
+  {
+   "id": "wr",
+   "grapheme": "wr",
+   "say": "rrr",
+   "hint": "w молчит — читаем только R",
+   "emoji": "✍️",
+   "examples": [
+    "write",
+    "wrap"
+   ]
+  },
+  {
+   "id": "kn",
+   "grapheme": "kn",
+   "say": "nnn",
+   "hint": "k молчит — читаем только N",
+   "emoji": "🦵",
+   "examples": [
+    "knee",
+    "knot"
+   ]
+  },
+  {
+   "id": "mb",
+   "grapheme": "mb",
+   "say": "mmm",
+   "hint": "b молчит — читаем только M",
+   "emoji": "🐑",
+   "examples": [
+    "lamb",
+    "thumb"
+   ]
+  },
+  {
+   "id": "le",
+   "grapheme": "le",
+   "say": "ul",
+   "hint": "le в конце — «ул»",
+   "emoji": "🍎",
+   "examples": [
+    "apple",
+    "table"
+   ]
+  },
+  {
+   "id": "tion",
+   "grapheme": "tion",
+   "say": "shun",
+   "hint": "tion — «шн»",
+   "emoji": "🚉",
+   "examples": [
+    "station",
+    "action"
+   ]
+  },
+  {
+   "id": "sion",
+   "grapheme": "sion",
+   "say": "zhun",
+   "hint": "sion — «жн»",
+   "emoji": "📺",
+   "examples": [
+    "vision",
+    "television"
+   ]
+  },
+  {
+   "id": "ea_e",
+   "grapheme": "ea",
+   "say": "eh",
+   "hint": "Иногда ea — короткое Э",
+   "emoji": "🍞",
+   "examples": [
+    "head",
+    "bread"
+   ]
+  },
+  {
+   "id": "o_u",
+   "grapheme": "o",
+   "say": "uh",
+   "hint": "Иногда o звучит как короткое А",
+   "emoji": "❤️",
+   "examples": [
+    "mother",
+    "love"
+   ]
+  },
+  {
+   "id": "ey",
+   "grapheme": "ey",
+   "say": "ee",
+   "hint": "ey в конце — И",
+   "emoji": "🔑",
+   "examples": [
+    "key",
+    "monkey"
+   ]
+  },
+  {
+   "id": "wa",
+   "grapheme": "wa",
+   "say": "waw",
+   "hint": "После w буква a часто звучит как О",
+   "emoji": "💧",
+   "examples": [
+    "water",
+    "wash"
+   ]
+  },
+  {
+   "id": "ture",
+   "grapheme": "ture",
+   "say": "cher",
+   "hint": "ture — «чэ»",
+   "emoji": "🖼️",
+   "examples": [
+    "picture",
+    "nature"
+   ]
+  },
+  {
+   "id": "ould",
+   "grapheme": "ould",
+   "say": "ood",
+   "hint": "ould — «уд» (l молчит)",
+   "emoji": "🤔",
+   "examples": [
+    "could",
+    "would"
+   ]
+  },
+  {
+   "id": "ought",
+   "grapheme": "ought",
+   "say": "ort",
+   "hint": "ought — «от»",
+   "emoji": "💭",
+   "examples": [
+    "bought",
+    "thought"
+   ]
+  },
+  {
+   "id": "aught",
+   "grapheme": "aught",
+   "say": "ort",
+   "hint": "aught — «от»",
+   "emoji": "👩‍🏫",
+   "examples": [
+    "caught",
+    "taught"
+   ]
+  },
+  {
+   "id": "ve",
+   "grapheme": "ve",
+   "say": "v",
+   "hint": "Английские слова не кончаются на v — пишем ve",
+   "emoji": "🎁",
+   "examples": [
+    "have",
+    "give"
+   ]
+  },
+  {
+   "id": "ies",
+   "grapheme": "ies",
+   "say": "eez",
+   "hint": "y → ies во множественном числе",
+   "emoji": "🍒",
+   "examples": [
+    "puppies",
+    "cherries"
+   ]
+  }
+ ]
+}

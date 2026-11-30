@@ -1,0 +1,132 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Читайка ABC — пакет контента",
+  "description": "Один JSON-файл = пакет. Все поля верхнего уровня необязательны. Можно также положить в файл один урок без обёртки.",
+  "type": "object",
+  "properties": {
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["number", "title"],
+        "properties": {
+          "number": { "type": "integer", "description": "Номер модуля (группы уроков). 6+ — свои модули." },
+          "title": { "type": "string" },
+          "emoji": { "type": "string" }
+        }
+      }
+    },
+    "phonics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["grapheme"],
+        "properties": {
+          "id": { "type": "string", "description": "Уникальный ключ; по умолчанию = grapheme" },
+          "grapheme": { "type": "string", "description": "Как пишется: sh, a_e, igh" },
+          "say": { "type": "string", "description": "Что произносит TTS как «звук»: sss, shhh, ay" },
+          "hint": { "type": "string", "description": "Подсказка по-русски" },
+          "emoji": { "type": "string" },
+          "examples": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "alphabet": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["letter"],
+        "properties": {
+          "letter": { "type": "string" },
+          "name": { "type": "string", "description": "Название буквы для TTS: bee" },
+          "sound": { "type": "string", "description": "Звук буквы для TTS: buh" },
+          "word": { "type": "string" },
+          "emoji": { "type": "string" },
+          "ru": { "type": "string" }
+        }
+      }
+    },
+    "lessons": { "type": "array", "items": { "$ref": "#/definitions/lesson" } },
+    "tales": { "type": "array", "items": { "$ref": "#/definitions/story" } }
+  },
+  "definitions": {
+    "word": {
+      "description": "Слово: строка \"cat\" или объект",
+      "oneOf": [
+        { "type": "string" },
+        {
+          "type": "object",
+          "required": ["text"],
+          "properties": {
+            "text": { "type": "string" },
+            "parts": {
+              "type": "array",
+              "items": { "type": "string" },
+              "description": "Части для чтения по звукам. \"sh\" — фоникс sh; \"a:a_e\" — буква a со звуком a_e; \"(e)\" — немая буква. Склеенные части должны давать text."
+            },
+            "emoji": { "type": "string", "description": "Картинка; слова с эмодзи участвуют в заданиях «найди картинку»" },
+            "ru": { "type": "string", "description": "Перевод" },
+            "sight": { "type": "boolean", "description": "Слово-исключение (учится целиком)" }
+          }
+        }
+      ]
+    },
+    "story": {
+      "type": "object",
+      "required": ["sentences"],
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "titleRu": { "type": "string" },
+        "emoji": { "type": "string" },
+        "sentences": {
+          "type": "array",
+          "description": "Предложение — строка или {text, ru}. Каждое предложение автоматически режется на сегменты-слова по пробелам.",
+          "items": {
+            "oneOf": [
+              { "type": "string" },
+              {
+                "type": "object",
+                "required": ["text"],
+                "properties": { "text": { "type": "string" }, "ru": { "type": "string" } }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "task": {
+      "type": "object",
+      "required": ["type", "target", "options"],
+      "properties": {
+        "type": {
+          "enum": ["listen_pick_picture", "read_pick_picture", "listen_pick_word", "pick_sound"],
+          "description": "услышать→картинка; прочитать→картинка; услышать→слово; услышать звук→буквы"
+        },
+        "target": { "type": "string", "description": "Загаданное слово или id фоникса (для pick_sound)" },
+        "options": { "type": "array", "items": { "type": "string" }, "minItems": 2 },
+        "answer": { "type": "string", "description": "Правильный вариант; по умолчанию = target" }
+      }
+    },
+    "lesson": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "id": { "type": "string", "description": "Уникальный id. Совпадает со встроенным (L01..L54) — заменяет его." },
+        "module": { "type": "integer", "description": "Номер модуля; новый номер — новый раздел на карте" },
+        "order": { "type": "integer", "description": "Порядок внутри курса (сортировка: module, order)" },
+        "title": { "type": "string" },
+        "phonics": { "type": "array", "items": { "type": "string" }, "description": "id новых фониксов урока" },
+        "words": { "type": "array", "items": { "$ref": "#/definitions/word" } },
+        "sightWords": { "type": "array", "items": { "$ref": "#/definitions/word" } },
+        "story": { "$ref": "#/definitions/story" },
+        "tasks": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/task" },
+          "description": "Если пусто или нет — задания создаются автоматически из слов с эмодзи"
+        },
+        "reviewOf": { "type": "string", "description": "id урока для повторения в начале; по умолчанию — предыдущий" }
+      }
+    }
+  }
+}

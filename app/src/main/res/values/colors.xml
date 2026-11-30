@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Цвета для темы окна и иконки -->
+<resources>
+    <color name="brand">#FF5B5BD6</color>
+    <color name="bg">#FFFFF8EC</color>
+    <color name="ic_bg">#FFFFC93C</color>
+</resources>

@@ -1,0 +1,34 @@
+{
+  "modules": [
+    { "number": 6, "title": "Мои уроки", "emoji": "⭐" }
+  ],
+  "lessons": [
+    {
+      "id": "my-01",
+      "module": 6,
+      "order": 1,
+      "title": "Животные",
+      "phonics": [],
+      "words": [
+        { "text": "cat", "parts": ["c", "a", "t"], "emoji": "🐱", "ru": "кошка" },
+        { "text": "dog", "parts": ["d", "o", "g"], "emoji": "🐶", "ru": "собака" },
+        { "text": "fish", "parts": ["f", "i", "sh"], "emoji": "🐟", "ru": "рыба" },
+        { "text": "duck", "parts": ["d", "u", "ck"], "emoji": "🦆", "ru": "утка" },
+        { "text": "snake", "parts": ["sn", "a:a_e", "k", "(e)"], "emoji": "🐍", "ru": "змея" },
+        { "text": "goat", "parts": ["g", "oa", "t"], "emoji": "🐐", "ru": "коза" }
+      ],
+      "sightWords": [
+        { "text": "the", "ru": "(артикль)" }
+      ],
+      "story": {
+        "title": "My Pets",
+        "emoji": "🐾",
+        "sentences": [
+          { "text": "I have a cat and a dog.", "ru": "У меня есть кошка и собака." },
+          { "text": "The fish is in the pond.", "ru": "Рыбка в пруду." },
+          { "text": "The duck and the goat are on the farm.", "ru": "Утка и коза на ферме." }
+        ]
+      }
+    }
+  ]
+}

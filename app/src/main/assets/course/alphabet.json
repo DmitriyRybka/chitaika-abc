@@ -1,0 +1,212 @@
+{
+ "alphabet": [
+  {
+   "letter": "A",
+   "name": "ay",
+   "sound": "ah",
+   "word": "ant",
+   "emoji": "🐜",
+   "ru": "муравей"
+  },
+  {
+   "letter": "B",
+   "name": "bee",
+   "sound": "buh",
+   "word": "bus",
+   "emoji": "🚌",
+   "ru": "автобус"
+  },
+  {
+   "letter": "C",
+   "name": "see",
+   "sound": "kuh",
+   "word": "cat",
+   "emoji": "🐱",
+   "ru": "кошка"
+  },
+  {
+   "letter": "D",
+   "name": "dee",
+   "sound": "duh",
+   "word": "dog",
+   "emoji": "🐶",
+   "ru": "собака"
+  },
+  {
+   "letter": "E",
+   "name": "ee",
+   "sound": "eh",
+   "word": "egg",
+   "emoji": "🥚",
+   "ru": "яйцо"
+  },
+  {
+   "letter": "F",
+   "name": "ef",
+   "sound": "fff",
+   "word": "fish",
+   "emoji": "🐟",
+   "ru": "рыба"
+  },
+  {
+   "letter": "G",
+   "name": "jee",
+   "sound": "guh",
+   "word": "goat",
+   "emoji": "🐐",
+   "ru": "коза"
+  },
+  {
+   "letter": "H",
+   "name": "aitch",
+   "sound": "hah",
+   "word": "hat",
+   "emoji": "🎩",
+   "ru": "шляпа"
+  },
+  {
+   "letter": "I",
+   "name": "eye",
+   "sound": "ih",
+   "word": "insect",
+   "emoji": "🐞",
+   "ru": "насекомое"
+  },
+  {
+   "letter": "J",
+   "name": "jay",
+   "sound": "juh",
+   "word": "jet",
+   "emoji": "✈️",
+   "ru": "самолёт"
+  },
+  {
+   "letter": "K",
+   "name": "kay",
+   "sound": "kuh",
+   "word": "kite",
+   "emoji": "🪁",
+   "ru": "воздушный змей"
+  },
+  {
+   "letter": "L",
+   "name": "el",
+   "sound": "lll",
+   "word": "lion",
+   "emoji": "🦁",
+   "ru": "лев"
+  },
+  {
+   "letter": "M",
+   "name": "em",
+   "sound": "mmm",
+   "word": "moon",
+   "emoji": "🌙",
+   "ru": "луна"
+  },
+  {
+   "letter": "N",
+   "name": "en",
+   "sound": "nnn",
+   "word": "nest",
+   "emoji": "🪺",
+   "ru": "гнездо"
+  },
+  {
+   "letter": "O",
+   "name": "oh",
+   "sound": "aw",
+   "word": "octopus",
+   "emoji": "🐙",
+   "ru": "осьминог"
+  },
+  {
+   "letter": "P",
+   "name": "pee",
+   "sound": "puh",
+   "word": "pig",
+   "emoji": "🐷",
+   "ru": "свинья"
+  },
+  {
+   "letter": "Q",
+   "name": "cue",
+   "sound": "kwuh",
+   "word": "queen",
+   "emoji": "👑",
+   "ru": "королева"
+  },
+  {
+   "letter": "R",
+   "name": "ar",
+   "sound": "rrr",
+   "word": "rabbit",
+   "emoji": "🐰",
+   "ru": "кролик"
+  },
+  {
+   "letter": "S",
+   "name": "ess",
+   "sound": "sss",
+   "word": "sun",
+   "emoji": "☀️",
+   "ru": "солнце"
+  },
+  {
+   "letter": "T",
+   "name": "tee",
+   "sound": "tuh",
+   "word": "tiger",
+   "emoji": "🐯",
+   "ru": "тигр"
+  },
+  {
+   "letter": "U",
+   "name": "you",
+   "sound": "uh",
+   "word": "umbrella",
+   "emoji": "☂️",
+   "ru": "зонт"
+  },
+  {
+   "letter": "V",
+   "name": "vee",
+   "sound": "vvv",
+   "word": "van",
+   "emoji": "🚐",
+   "ru": "фургон"
+  },
+  {
+   "letter": "W",
+   "name": "double you",
+   "sound": "wuh",
+   "word": "web",
+   "emoji": "🕸️",
+   "ru": "паутина"
+  },
+  {
+   "letter": "X",
+   "name": "ex",
+   "sound": "ks",
+   "word": "fox",
+   "emoji": "🦊",
+   "ru": "лиса"
+  },
+  {
+   "letter": "Y",
+   "name": "why",
+   "sound": "yuh",
+   "word": "yo-yo",
+   "emoji": "🪀",
+   "ru": "йо-йо"
+  },
+  {
+   "letter": "Z",
+   "name": "zed",
+   "sound": "zzz",
+   "word": "zebra",
+   "emoji": "🦓",
+   "ru": "зебра"
+  }
+ ]
+}
